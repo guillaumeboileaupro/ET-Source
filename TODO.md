@@ -5,3 +5,12 @@
 - [ ] **ETS-03 - Generate reproducible injection datasets**: Combine validated source and noise configurations with provenance and independently controlled realizations.
 - [ ] **ETS-04 - Validate synthetic observations**: Test response limits, channel consistency, numerical agreement and metadata round trips.
 - [ ] **ETS-05 - Package adapters and examples**: Deliver independent APIs, CLI, synthetic notebooks and integration tests.
+
+## Implementation checkpoints
+
+Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
+
+- [ ] **ETS-02.1 - Validate detector-projected waveforms**: Test independent detector orientations, network channel mappings, time delays, polarization and response normalization.
+- [ ] **ETS-03.1 - Generate matched network injection ensembles**: Store per-detector strain, independent/correlated noise and injected truth with consistent sampling and manifest seeds.
+- [ ] **ETS-04.1 - Develop detection-range and horizon interfaces**: Specify redshift, source/observer mass, waveform termination, SNR integral and sensitivity configuration. Test analytical limits and independent waveform reference comparisons.
+- [ ] **ETS-04.2 - Verify selection across source populations**: Distinguish optimal, orientation-averaged and detected populations. Check results under fixed thresholds and changing instrument response.
