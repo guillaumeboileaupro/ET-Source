@@ -19,3 +19,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] First validate a single waveform projected into calibrated strain for each specified detector orientation; verify the long-wavelength colocated triangle cancellation and its domain before adding any environmental noise.
 - [ ] Use a checksum-identified ET design curve for a short strain injection ensemble, with explicit sampling, band and noise seeds; no seismometer series can substitute for strain.
+
+## Next integrated scientific milestones (2026-12-29)
+
+- [ ] **ETS-02.2**: After ET-Instrument finite-arm/separated geometry qualification, propagate a single GW-Sources waveform through the three calibrated detectors; compare phase and amplitude with the co-located limit and quantify null-channel leakage over frequency and sky.
+- [ ] **ETS-03.2**: Reuse the ET-Cosmology and ET-Instrument observation contracts to combine independent correlated strain noise and resolved waveform injections, with GW-Core provenance and immutable truth labels. Test complex CSD cross-term closure and reference matched-filter SNR with no-injection controls.
