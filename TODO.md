@@ -24,3 +24,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] **ETS-02.2**: After ET-Instrument finite-arm/separated geometry qualification, propagate a single GW-Sources waveform through the three calibrated detectors; compare phase and amplitude with the co-located limit and quantify null-channel leakage over frequency and sky.
 - [ ] **ETS-03.2**: Reuse the ET-Cosmology and ET-Instrument observation contracts to combine independent correlated strain noise and resolved waveform injections, with GW-Core provenance and immutable truth labels. Test complex CSD cross-term closure and reference matched-filter SNR with no-injection controls.
+
+## Native-first architecture correction
+
+- [ ] **Native production gate**: Implement ET-specific source projections on the common Rust/GW-Sources contracts; add C++ scientific/GPU adapters only where supported, keeping source populations separate from detector response. Record owned native API, shared data schema, independent scientific parity, Linux build, parallel CPU and bounded-memory measurements. Qualify CUDA/ROCm and distributed execution by workload; do not close this gate on documentation or Python-only tests.
+- [ ] **Constants and configuration gate**: Audit all physical literals and consume versioned GW-Constants where applicable; retain explicit configuration, reference fixtures and historical parameter sets; test unit and binary64 parity.
