@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "et-source"
+version = "0.1.0.dev0"
+description = "Astrophysical sources projected into Einstein Telescope channels."
+requires-python = ">=3.10"
+license = {text = "GPL-3.0-only"}
+dependencies = [
+  "numpy>=1.26,<3",
+  "gw-constants @ git+https://github.com/guillaumeboileaupro/GW-Constants.git@9fe32be3d39e883388903c8738179a75d7972c1c",
+  "gw-sources @ git+https://github.com/guillaumeboileaupro/GW-Sources.git@216d82fec0255213fc9312583e66af2b45f1f986",
+  "et-instrument @ git+https://github.com/guillaumeboileaupro/ET-Instrument.git@99c44d773a85d45c639cd9409576b80ea5fbe3a1",
+  "gw-core[spectral] @ git+https://github.com/guillaumeboileaupro/GW-Core.git@5e52c937f51f837f52843829ce6cf7f32748d230",
+]
+
+[project.optional-dependencies]
+native = ["et-instrument-rust-native @ git+https://github.com/guillaumeboileaupro/ET-Instrument.git@99c44d773a85d45c639cd9409576b80ea5fbe3a1#subdirectory=native/python"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
