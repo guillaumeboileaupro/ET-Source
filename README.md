@@ -8,7 +8,7 @@ ET source observations, channel data and injection manifests.
 
 ## Development status
 
-The scientific requirements and interface design are defined. Model implementations and physical validation are planned.
+`et_source.project_binary` projects one monochromatic circular binary into the three channels of an ideal static triangle, with validity masks and a manifest. It is a numerical fixture. Chirping waveforms, site geometry, noise and physical validation are planned.
 
 ## Technology
 
@@ -20,14 +20,16 @@ Implement ET-specific source projections on the common Rust/GW-Sources contracts
 
 | Repository | Integration role |
 | --- | --- |
-| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Planned required integration dependency |
-| [GW-Sources](https://github.com/guillaumeboileaupro/GW-Sources) | Planned required integration dependency |
-| [ET-Instrument](https://github.com/guillaumeboileaupro/ET-Instrument) | Planned required integration dependency |
+| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Required, pinned to a commit in `pyproject.toml` |
+| [GW-Sources](https://github.com/guillaumeboileaupro/GW-Sources) | Required, pinned to a commit in `pyproject.toml` |
+| [ET-Instrument](https://github.com/guillaumeboileaupro/ET-Instrument) | Required, pinned to a commit in `pyproject.toml` |
 
 ## Development
 
 ```bash
 python3 scripts/check_specification.py
+python -m pip install -e ".[native]"
+python -m unittest discover -s tests -v
 ```
 
 - [Requirements](SPECIFICATIONS.md)
@@ -36,6 +38,7 @@ python3 scripts/check_specification.py
 - [Tasks](TODO.md)
 - [Validation](docs/VALIDATION.md)
 - [User workflows](docs/USER_EXPERIENCE.md)
+- [Notebook interface](docs/NOTEBOOK_INTERFACE.md)
 
 ## Licence
 
